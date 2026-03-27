@@ -1,4 +1,5 @@
 import Foundation
+import SwiftData
 
 /// Loads textbook vocabulary data from bundled JSON resources
 /// to provide context for AI card generation.
@@ -77,9 +78,110 @@ enum TextbookDataProvider {
         return lessons
     }
 
+    /// Load lessons merged with local manual supplements stored on this device.
+    static func loadLessons(grade: Grade, semester: Semester, modelContext: ModelContext) -> [TextbookLesson] {
+        let baseLessons = loadLessons(grade: grade, semester: semester)
+        let supplements = supplementsForLessons(grade: grade, semester: semester, modelContext: modelContext)
+        return mergeLessons(baseLessons: baseLessons, supplements: supplements)
+    }
+
     /// Backward-compatible: load lessons for grade 2 (existing callers)
     static func loadLessons(semester: Semester) -> [TextbookLesson] {
         loadLessons(grade: .grade2, semester: semester)
+    }
+
+    static func mergeLessons(
+        baseLessons: [TextbookLesson],
+        supplements: [TextbookSupplement]
+    ) -> [TextbookLesson] {
+        var mergedByLesson = Dictionary(uniqueKeysWithValues: baseLessons.map { ($0.lesson, $0) })
+
+        let groupedSupplements = Dictionary(grouping: supplements, by: \.lesson)
+        for (lessonNumber, lessonSupplements) in groupedSupplements {
+            let sortedSupplements = lessonSupplements.sorted {
+                if $0.createdAt == $1.createdAt {
+                    return $0.char < $1.char
+                }
+                return $0.createdAt < $1.createdAt
+            }
+
+            if var lesson = mergedByLesson[lessonNumber] {
+                var characters = lesson.characters
+                for supplement in sortedSupplements {
+                    if let index = characters.firstIndex(where: { $0.char == supplement.char }) {
+                        let mergedWords = mergeWords(base: characters[index].words, extra: supplement.words)
+                        characters[index] = TextbookCharacter(char: supplement.char, words: mergedWords)
+                    } else {
+                        characters.append(TextbookCharacter(char: supplement.char, words: supplement.words))
+                    }
+                }
+                lesson = TextbookLesson(
+                    lesson: lesson.lesson,
+                    title: lesson.title,
+                    type: lesson.type,
+                    unit: lesson.unit,
+                    characters: characters
+                )
+                mergedByLesson[lessonNumber] = lesson
+            } else if let first = sortedSupplements.first {
+                let characters = sortedSupplements.map {
+                    TextbookCharacter(char: $0.char, words: $0.words)
+                }
+                mergedByLesson[lessonNumber] = TextbookLesson(
+                    lesson: lessonNumber,
+                    title: first.lessonTitle,
+                    type: "课文",
+                    unit: first.unit,
+                    characters: characters
+                )
+            }
+        }
+
+        return mergedByLesson.values.sorted { $0.lesson < $1.lesson }
+    }
+
+    @MainActor
+    static func saveSupplement(
+        grade: Grade,
+        semester: Semester,
+        lesson: TextbookLesson,
+        char: String,
+        words: [String],
+        modelContext: ModelContext
+    ) throws {
+        let normalizedChar = char.trimmingCharacters(in: .whitespacesAndNewlines)
+        let normalizedWords = normalizeWords(words)
+
+        guard !normalizedChar.isEmpty, !normalizedWords.isEmpty else { return }
+
+        if let existing = existingSupplement(
+            grade: grade,
+            semester: semester,
+            lesson: lesson.lesson,
+            char: normalizedChar,
+            modelContext: modelContext
+        ) {
+            existing.words = normalizedWords
+        } else {
+            let supplement = TextbookSupplement(
+                grade: grade.rawValue,
+                semester: semester.rawValue,
+                lesson: lesson.lesson,
+                lessonTitle: lesson.title,
+                unit: lesson.unit,
+                char: normalizedChar,
+                words: normalizedWords
+            )
+            modelContext.insert(supplement)
+        }
+
+        try modelContext.save()
+    }
+
+    @MainActor
+    static func deleteSupplement(_ supplement: TextbookSupplement, modelContext: ModelContext) throws {
+        modelContext.delete(supplement)
+        try modelContext.save()
     }
 
     // MARK: - Context
@@ -178,5 +280,57 @@ enum TextbookDataProvider {
             }
         }
         return chars
+    }
+
+    private static func mergeWords(base: [String], extra: [String]) -> [String] {
+        var merged: [String] = []
+        for word in base + extra {
+            let trimmed = word.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !trimmed.isEmpty, !merged.contains(trimmed) {
+                merged.append(trimmed)
+            }
+        }
+        return merged
+    }
+
+    private static func normalizeWords(_ words: [String]) -> [String] {
+        var normalized: [String] = []
+        for word in words {
+            let trimmed = word.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !trimmed.isEmpty, !normalized.contains(trimmed) {
+                normalized.append(trimmed)
+            }
+        }
+        return normalized
+    }
+
+    private static func supplementsForLessons(
+        grade: Grade,
+        semester: Semester,
+        modelContext: ModelContext
+    ) -> [TextbookSupplement] {
+        let descriptor = FetchDescriptor<TextbookSupplement>(sortBy: [SortDescriptor(\.createdAt)])
+        let allSupplements = (try? modelContext.fetch(descriptor)) ?? []
+        return allSupplements.filter {
+            $0.grade == grade.rawValue && $0.semester == semester.rawValue
+        }
+    }
+
+    @MainActor
+    static func existingSupplement(
+        grade: Grade,
+        semester: Semester,
+        lesson: Int,
+        char: String,
+        modelContext: ModelContext
+    ) -> TextbookSupplement? {
+        let descriptor = FetchDescriptor<TextbookSupplement>(sortBy: [SortDescriptor(\.createdAt)])
+        let allSupplements = (try? modelContext.fetch(descriptor)) ?? []
+        return allSupplements.first {
+            $0.grade == grade.rawValue &&
+            $0.semester == semester.rawValue &&
+            $0.lesson == lesson &&
+            $0.char == char
+        }
     }
 }

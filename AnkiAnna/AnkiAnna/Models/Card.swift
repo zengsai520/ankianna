@@ -47,3 +47,36 @@ final class Card {
         self.createdAt = Date()
     }
 }
+
+@Model
+final class TextbookSupplement {
+    var id: UUID
+    var grade: Int
+    var semester: String
+    var lesson: Int
+    var lessonTitle: String
+    var unit: Int
+    var char: String
+    var words: [String]
+    var createdAt: Date
+
+    init(
+        grade: Int,
+        semester: String,
+        lesson: Int,
+        lessonTitle: String,
+        unit: Int,
+        char: String,
+        words: [String]
+    ) {
+        self.id = UUID()
+        self.grade = grade
+        self.semester = semester
+        self.lesson = lesson
+        self.lessonTitle = lessonTitle
+        self.unit = unit
+        self.char = char
+        self.words = words
+        self.createdAt = Date()
+    }
+}

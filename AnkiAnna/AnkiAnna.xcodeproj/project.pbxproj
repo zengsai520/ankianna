@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 63;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -17,6 +17,7 @@
 		176E6358C2130DD9875B8147 /* BadgeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4C4A7AE8B1B2C6B03E9F8B /* BadgeService.swift */; };
 		1931A8B420CE51DBE6CB7181 /* CardPromptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3675974735D72044D27836 /* CardPromptView.swift */; };
 		1C6255B5D89BBBA5B422FC1A /* StreakCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 894905687DC7EBE0A8EA3F81 /* StreakCalendarView.swift */; };
+		20158F23491BB7885AD6F3CA /* Pods_AnkiAnnaTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DBB0E715798EF064E00A6FFB /* Pods_AnkiAnnaTests.framework */; };
 		205CBBBCD0038AAD763628E1 /* CelebrationEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 988881E3DABB97C441CAFDAC /* CelebrationEffects.swift */; };
 		22B7EE5A824593450D25FF75 /* SM2EngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F833511A10A25B7D26B5A25 /* SM2EngineTests.swift */; };
 		23B75C01A9C4E4984CAA3376 /* textbook_grade2_upper.json in Resources */ = {isa = PBXBuildFile; fileRef = 26CD99F77E2EF86C2F74E4FF /* textbook_grade2_upper.json */; };
@@ -90,6 +91,7 @@
 		D30C62A311DFD5C3F6974696 /* TTSServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE88DED8995DAD67B8FBEE1 /* TTSServiceTests.swift */; };
 		D384AAEC6106B2FA432EA7B8 /* SessionCompleteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9D8DB76F431F78CD7FFF91B /* SessionCompleteTests.swift */; };
 		D3BDF28810998077DB1DBA80 /* textbook_grade5_lower.json in Resources */ = {isa = PBXBuildFile; fileRef = 49F6B9AE8BA86168C766738A /* textbook_grade5_lower.json */; };
+		D508D492BF517EA99E3D9CFF /* Pods_AnkiAnna.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F682B0A706CEB40759B8191 /* Pods_AnkiAnna.framework */; };
 		D63827A262C4A4615C30EC56 /* HandwritingRecognizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C5497CBBFB43009DF6E6E00 /* HandwritingRecognizerTests.swift */; };
 		D8098BFDEE0654308855653B /* TodayOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744D56365741CA7C6AC20E7B /* TodayOverviewView.swift */; };
 		D95FFB1C981740E6373A383B /* MatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C53C552E743CA3D84CCE3B6C /* MatchViewModel.swift */; };
@@ -151,6 +153,7 @@
 		2BF2128133161ED9C979AAEF /* textbook_grade3_lower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = textbook_grade3_lower.json; sourceTree = "<group>"; };
 		2BFA2E208693A3AE316A4FC0 /* textbook_grade2_lower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = textbook_grade2_lower.json; sourceTree = "<group>"; };
 		2D618EB9740B3B41CC1F89D6 /* TimeAttackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeAttackView.swift; sourceTree = "<group>"; };
+		2F682B0A706CEB40759B8191 /* Pods_AnkiAnna.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AnkiAnna.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		30F0031BE44FFB683858845F /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
 		36EBAAE31A1925F4BA85E261 /* CharacterStatsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterStatsTests.swift; sourceTree = "<group>"; };
 		3901FCCD8F76ABAD0A946D3F /* LevelServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelServiceTests.swift; sourceTree = "<group>"; };
@@ -161,6 +164,7 @@
 		488A9510AC6528CFFE8087F0 /* LevelsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelsViewModel.swift; sourceTree = "<group>"; };
 		48A712BB5249349C21C5B6F7 /* CardEditTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardEditTests.swift; sourceTree = "<group>"; };
 		494AE74582602E6464E9AE5B /* LevelService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelService.swift; sourceTree = "<group>"; };
+		49EE00BA0E2EF9E919398869 /* Pods-AnkiAnnaTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnkiAnnaTests.release.xcconfig"; path = "Target Support Files/Pods-AnkiAnnaTests/Pods-AnkiAnnaTests.release.xcconfig"; sourceTree = "<group>"; };
 		49F6B9AE8BA86168C766738A /* textbook_grade5_lower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = textbook_grade5_lower.json; sourceTree = "<group>"; };
 		510424713F2A39D1B5C264C5 /* WritingAttemptTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WritingAttemptTests.swift; sourceTree = "<group>"; };
 		542553FE8F9C8FBD97FD287D /* SurvivalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurvivalView.swift; sourceTree = "<group>"; };
@@ -171,6 +175,7 @@
 		72F0BC5E415A8BBA970D2891 /* CharacterStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterStats.swift; sourceTree = "<group>"; };
 		73302C88BA99643F5041D15D /* SurvivalViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurvivalViewModelTests.swift; sourceTree = "<group>"; };
 		744D56365741CA7C6AC20E7B /* TodayOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayOverviewView.swift; sourceTree = "<group>"; };
+		78A5051FB6787D2986C1B335 /* Pods-AnkiAnna.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnkiAnna.release.xcconfig"; path = "Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna.release.xcconfig"; sourceTree = "<group>"; };
 		78CE539EA26B80CC88550A77 /* AnkiAnnaUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AnkiAnnaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		78D425F16C83D5B7DBBC5F58 /* TrendChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendChartView.swift; sourceTree = "<group>"; };
 		7A0763CD8E573CE8BC12BE33 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
@@ -178,7 +183,7 @@
 		7C8C8F624B0D67EAA9B114C7 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
 		7D58E6FEB619B9BE59B8D2FC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		7FB7529B8D21EF38D587DFCB /* TextbookBrowserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextbookBrowserTests.swift; sourceTree = "<group>"; };
-		8007726F88F19791B909DB8F /* AnkiAnna.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AnkiAnna.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8007726F88F19791B909DB8F /* AnkiAnna.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnkiAnna.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		803F4E3BAC49B1684AC1A7A9 /* MatchViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchViewModelTests.swift; sourceTree = "<group>"; };
 		846717C9766B879CB908CFB2 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
 		84C1C8E4BA66B2F2F6BA61A0 /* HandwritingRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandwritingRecognizer.swift; sourceTree = "<group>"; };
@@ -189,6 +194,7 @@
 		894905687DC7EBE0A8EA3F81 /* StreakCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCalendarView.swift; sourceTree = "<group>"; };
 		93E01DB08EFBFCA62E674550 /* dino.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = dino.usdz; sourceTree = "<group>"; };
 		94438DFDD81EEB8AE6732939 /* UITestSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITestSeeder.swift; sourceTree = "<group>"; };
+		95C6C7C0712C0AE196738ACD /* Pods-AnkiAnnaTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnkiAnnaTests.debug.xcconfig"; path = "Target Support Files/Pods-AnkiAnnaTests/Pods-AnkiAnnaTests.debug.xcconfig"; sourceTree = "<group>"; };
 		988881E3DABB97C441CAFDAC /* CelebrationEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelebrationEffects.swift; sourceTree = "<group>"; };
 		98E9BF4AA0484F4A30507781 /* FullJourneyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullJourneyTests.swift; sourceTree = "<group>"; };
 		9C3675974735D72044D27836 /* CardPromptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardPromptView.swift; sourceTree = "<group>"; };
@@ -220,9 +226,10 @@
 		D436E8F71B165B500B67F61E /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		D6A225EB7005EEB2DE0653A5 /* AnkiAnnaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnkiAnnaApp.swift; sourceTree = "<group>"; };
 		D95BD5751D2748459F459680 /* LearningViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningViewModelTests.swift; sourceTree = "<group>"; };
+		DBB0E715798EF064E00A6FFB /* Pods_AnkiAnnaTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AnkiAnnaTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		DC7BAEAC75ED454053EBEF60 /* AddCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCardView.swift; sourceTree = "<group>"; };
 		E19010BF3F9A0A68655335E7 /* textbook_grade1_lower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = textbook_grade1_lower.json; sourceTree = "<group>"; };
-		E28608525112E217B1E21564 /* AnkiAnnaTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AnkiAnnaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E28608525112E217B1E21564 /* AnkiAnnaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AnkiAnnaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E3FBCA921861E86D6C50AD94 /* SpellingCheckerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellingCheckerTests.swift; sourceTree = "<group>"; };
 		E7FA6C5CB871576E090B6D24 /* MascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MascotView.swift; sourceTree = "<group>"; };
 		E93D933ECB8A3C85780CF188 /* EmptyStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateTests.swift; sourceTree = "<group>"; };
@@ -236,9 +243,29 @@
 		F9D8DB76F431F78CD7FFF91B /* SessionCompleteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCompleteTests.swift; sourceTree = "<group>"; };
 		FA4C4A7AE8B1B2C6B03E9F8B /* BadgeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeService.swift; sourceTree = "<group>"; };
 		FA5AE2DE76102B8F3423EEF2 /* CardLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardLibraryView.swift; sourceTree = "<group>"; };
+		FC5ED069A5399F17B2370E8C /* Pods-AnkiAnna.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnkiAnna.debug.xcconfig"; path = "Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna.debug.xcconfig"; sourceTree = "<group>"; };
 		FC81E7894202A55B306F9BB6 /* WritingCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WritingCanvasView.swift; sourceTree = "<group>"; };
 		FDA1E2437E346958B6AD9BCD /* textbook_grade5_upper.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = textbook_grade5_upper.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		674E5FA1662F6B2DB641A406 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D508D492BF517EA99E3D9CFF /* Pods_AnkiAnna.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF7B523385A35D168685EB42 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20158F23491BB7885AD6F3CA /* Pods_AnkiAnnaTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		2DBD21DFA3A8077CCE281999 /* Match */ = {
@@ -292,6 +319,15 @@
 				C9CA1B8DF24616F047B40977 /* SurvivalViewModel.swift */,
 			);
 			path = Survival;
+			sourceTree = "<group>";
+		};
+		50E551820F3DAD495302648A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2F682B0A706CEB40759B8191 /* Pods_AnkiAnna.framework */,
+				DBB0E715798EF064E00A6FFB /* Pods_AnkiAnnaTests.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		5440DAFD575589F677769D80 /* Products */ = {
@@ -454,6 +490,8 @@
 				921B174ABFB7DCF24D69505A /* AnkiAnnaTests */,
 				78AE814F56B8DCC46426EB95 /* AnkiAnnaUITests */,
 				5440DAFD575589F677769D80 /* Products */,
+				F060CE987BF08584B5E3A31C /* Pods */,
+				50E551820F3DAD495302648A /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -486,6 +524,17 @@
 			path = Models;
 			sourceTree = "<group>";
 		};
+		F060CE987BF08584B5E3A31C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FC5ED069A5399F17B2370E8C /* Pods-AnkiAnna.debug.xcconfig */,
+				78A5051FB6787D2986C1B335 /* Pods-AnkiAnna.release.xcconfig */,
+				95C6C7C0712C0AE196738ACD /* Pods-AnkiAnnaTests.debug.xcconfig */,
+				49EE00BA0E2EF9E919398869 /* Pods-AnkiAnnaTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		F81FC4F2813280E6CCC087F4 /* Learning */ = {
 			isa = PBXGroup;
 			children = (
@@ -513,16 +562,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 6A0FB8F0070EC54F80350F9D /* Build configuration list for PBXNativeTarget "AnkiAnna" */;
 			buildPhases = (
+				22FF99011B29B18EF0776F0A /* [CP] Check Pods Manifest.lock */,
 				6C24E8F7D6818DA968423BA2 /* Sources */,
 				0BEBA4DE10B1F7F90CF9E249 /* Resources */,
+				674E5FA1662F6B2DB641A406 /* Frameworks */,
+				A13BCAE176208260369234E9 /* [CP] Embed Pods Frameworks */,
+				D297EA48BFCC3BEFF4A4C2AE /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = AnkiAnna;
-			packageProductDependencies = (
-			);
 			productName = AnkiAnna;
 			productReference = 8007726F88F19791B909DB8F /* AnkiAnna.app */;
 			productType = "com.apple.product-type.application";
@@ -539,8 +590,6 @@
 				2317B1D07AB9F9C399278089 /* PBXTargetDependency */,
 			);
 			name = AnkiAnnaUITests;
-			packageProductDependencies = (
-			);
 			productName = AnkiAnnaUITests;
 			productReference = 78CE539EA26B80CC88550A77 /* AnkiAnnaUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -549,7 +598,9 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = BD92946ABD40B2C310AA6FB6 /* Build configuration list for PBXNativeTarget "AnkiAnnaTests" */;
 			buildPhases = (
+				902DEEC0583CA3D0DE85F98E /* [CP] Check Pods Manifest.lock */,
 				5073A05A860FAA3968FFBAEE /* Sources */,
+				CF7B523385A35D168685EB42 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -557,8 +608,6 @@
 				A4F7C90C0CF7FB2E5F962E1B /* PBXTargetDependency */,
 			);
 			name = AnkiAnnaTests;
-			packageProductDependencies = (
-			);
 			productName = AnkiAnnaTests;
 			productReference = E28608525112E217B1E21564 /* AnkiAnnaTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -573,7 +622,6 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					ACA4A9B01E0DAD3027A1CA31 = {
-						DevelopmentTeam = SSG79B289M;
 						ProvisioningStyle = Automatic;
 					};
 					D6A3874FBCE37F6A0770C596 = {
@@ -591,7 +639,7 @@
 			);
 			mainGroup = BF1DBCBEF66E9432D0B66754;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			productRefGroup = 5440DAFD575589F677769D80 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -623,6 +671,95 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		22FF99011B29B18EF0776F0A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AnkiAnna-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		902DEEC0583CA3D0DE85F98E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AnkiAnnaTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A13BCAE176208260369234E9 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D297EA48BFCC3BEFF4A4C2AE /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AnkiAnna/Pods-AnkiAnna-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		2FF85C7033D85D718AD764E8 /* Sources */ = {
@@ -756,11 +893,12 @@
 /* Begin XCBuildConfiguration section */
 		5E18681A9F7FCB0A87CE5B02 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FC5ED069A5399F17B2370E8C /* Pods-AnkiAnna.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = SSG79B289M;
+				DEVELOPMENT_TEAM = AS4LNWTK4T;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -842,11 +980,12 @@
 		};
 		6F88528639690CFFB685AD27 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 78A5051FB6787D2986C1B335 /* Pods-AnkiAnna.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = SSG79B289M;
+				DEVELOPMENT_TEAM = AS4LNWTK4T;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -955,6 +1094,7 @@
 		};
 		A3A8C618AB2EFFD8BAC00316 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 95C6C7C0712C0AE196738ACD /* Pods-AnkiAnnaTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
@@ -972,6 +1112,7 @@
 		};
 		B796D1D93293A4D761C82193 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 49EE00BA0E2EF9E919398869 /* Pods-AnkiAnnaTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;

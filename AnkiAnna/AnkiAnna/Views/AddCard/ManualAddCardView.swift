@@ -195,7 +195,11 @@ struct ManualAddCardView: View {
     }
 
     private func loadLessons() {
-        lessons = TextbookDataProvider.loadLessons(grade: selectedGrade, semester: selectedSemester)
+        lessons = TextbookDataProvider.loadLessons(
+            grade: selectedGrade,
+            semester: selectedSemester,
+            modelContext: modelContext
+        )
         selectedLessonIndex = 0
         // Clear previous results when switching
         generatedCards = []

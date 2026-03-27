@@ -10,17 +10,17 @@ struct AnkiAnnaApp: App {
         if CommandLine.arguments.contains("-UITestMode") {
             let config = ModelConfiguration(isStoredInMemoryOnly: true)
             modelContainer = try! ModelContainer(
-                for: Card.self, ReviewRecord.self, DailySession.self, UserProfile.self, CharacterStats.self, LevelProgress.self, WritingAttempt.self,
+                for: Card.self, ReviewRecord.self, DailySession.self, UserProfile.self, CharacterStats.self, LevelProgress.self, WritingAttempt.self, TextbookSupplement.self,
                 configurations: config
             )
         } else {
             modelContainer = try! ModelContainer(
-                for: Card.self, ReviewRecord.self, DailySession.self, UserProfile.self, CharacterStats.self, WritingAttempt.self
+                for: Card.self, ReviewRecord.self, DailySession.self, UserProfile.self, CharacterStats.self, WritingAttempt.self, TextbookSupplement.self
             )
         }
         #else
         modelContainer = try! ModelContainer(
-            for: Card.self, ReviewRecord.self, DailySession.self, UserProfile.self, CharacterStats.self, WritingAttempt.self
+            for: Card.self, ReviewRecord.self, DailySession.self, UserProfile.self, CharacterStats.self, WritingAttempt.self, TextbookSupplement.self
         )
         #endif
     }
